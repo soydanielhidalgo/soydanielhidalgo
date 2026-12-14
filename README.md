@@ -81,6 +81,7 @@ As a Senior Technician in Network Computer Systems Administration, I focus on bu
 - 🛡️ **Identity and Cybersecurity:** User and group management in Active Directory, access security with MFA/2FA, and malware remediation with antivirus software.
 
 ## <img src="images/trophy.gif" width="28" alt="Trophy emoji"> Achievements and Awards
+- Certified **C1 Advanced English** level via [EF SET English Certificate](https://cert.efset.org/es/KswZgY).
 - I have completed the [ACCESS Intensive English Microscholarship Program](https://idiomasifisa.com/access-microscholarship-program-2/) sponsored by the U.S. State Department for Venezuela.
 - Member of the Venezuelan Access Alumni Network thanks to [EducationUSA](http://www.educationusa.state.gov/) and [IFISA](https://idiomasifisa.com/).
 
