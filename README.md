@@ -89,7 +89,7 @@ As a Senior Technician in Network Computer Systems Administration, I focus on bu
 
 I build and share most of my projects here on **GitHub** and **LinkedIn**. Feel free to explore [all my repositories](https://github.com/soydanielhidalgo?tab=repositories) or check out my pinned projects below to see my best work.
 
-If you find my work helpful and would like to support me, feel free to [sponsor me on GitHub](https://github.com/sponsors/soydanielhidalgo)! 💖
+If you enjoy my work and would like to support me, feel free to [sponsor me on GitHub](https://github.com/sponsors/soydanielhidalgo)! 💖
 
 <div align="center">
   <picture>
